@@ -13,3 +13,5 @@ libstdc++-32bit
 libdrm-32bit
 libglvnd-32bit
 libva-32bit
+openjdk25
+PrismLauncher

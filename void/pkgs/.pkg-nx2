@@ -1,0 +1,10 @@
+clang
+lld
+SDL3-devel
+opus-devel
+libvpx-devel
+libdav1d-devel
+libzstd-devel
+Vulkan-Headers
+vulkan-loader-devel
+libstdc++-devel
