@@ -1,6 +1,6 @@
 # ---- Apps ----
 exec --no-startup-id hsetroot -solid "#121212"
-exec --no-startup-id ~/.cargo/bin/kanata -n -c ~/dotfiles/kanata/.config/kanata/void.kbd > /tmp/kanata.log 2>&1
+exec --no-startup-id ~/.cargo/bin/kanata -n -c ~/dotfiles/common/.config/kanata/void.kbd > /tmp/kanata.log 2>&1
 exec --no-startup-id devmon --no-gui
 exec --no-startup-id xrdb -merge ~/.Xresources
 exec --no-startup-id dunst
@@ -28,6 +28,7 @@ bindsym Mod4+space exec dmenu_run -i -b -nb '#121212' -nf '#cdcab1' -sb '#242424
 bindsym Mod4+q kill 
 bindsym Mod4+h move scratchpad
 bindsym Mod4+s scratchpad show
+bindsym Mod4+r exec ~/dotfiles/void/.config/i3/power.sh
 bindsym Mod4+Tab exec ~/dotfiles/void/.config/i3/window.sh
 bindsym Mod4+comma workspace prev
 bindsym Mod4+period workspace next
@@ -66,10 +67,10 @@ gaps inner 8
 hide_edge_borders none
 
 # client.<class>        border   bg       text     indicator child_border
-client.focused          #d45b4b  #d45b4b  #191919  #d45b4b   #d45b4b
-client.focused_inactive #d45b4b  #d45b4b  #cdcab1  #191919   #191919
-client.unfocused        #d45b4b  #d45b4b  #cdcab1  #191919   #191919
-client.urgent           #191919  #191919  #d45b4b  #191919   #191919
+client.focused          #cdcab1  #cdcab1  #191919  #cdcab1   #cdcab1
+client.focused_inactive #cdcab1  #cdcab1  #696a6c  #191919   #191919
+client.unfocused        #cdcab1  #cdcab1  #696a6c  #191919   #191919
+client.urgent           #191919  #191919  #cdcab1  #191919   #191919
 
 bar {
     i3bar_command i3bar --transparency

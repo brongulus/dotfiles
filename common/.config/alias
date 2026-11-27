@@ -4,6 +4,7 @@ alias dlp='yt-dlp -o "%(playlist_title)s/%(playlist_index)s - %(title)s [%(id)s]
 alias ytdl='yt-dlp --extract-audio --audio-format mp3 --audio-quality 128K --embed-metadata --embed-thumbnail --convert-thumbnail jpg --output "%(playlist_title)s/%(playlist_index)s. %(artist)s - %(title)s.%(ext)s" --yes-playlist  --download-archive archive.txt'
 # --embed-thumbnail --convert-thumbnail jpg --ppa "ThumbnailsConvertor+FFmpeg_o:-c:v mjpeg -vf scale=320:320:force_original_aspect_ratio=increase,crop=320:320,format=yuv444p -pix_fmt yuv444p -q:v 2"
 alias yt='dlp yt-dlp -R 5000 --embed-chapters'
+alias ls='ls --color=never'
 alias lsd='ls -d */'
 alias tmux='tmux -u'
 alias mp='ncmpcpp'

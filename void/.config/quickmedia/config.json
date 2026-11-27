@@ -1,23 +1,23 @@
 {
     "search": {
-        "font_size": 16
+        "font_size": 20
     },
     "tab": {
-        "font_size": 16
+        "font_size": 20
     },
     "body": {
-        "title_font_size": 16,
-        "author_font_size": 14,
-        "description_font_size": 14,
+        "title_font_size": 20,
+        "author_font_size": 18,
+        "description_font_size": 18,
         "timestamp_font_size": 10,
-        "reaction_font_size": 14,
-        "progress_font_size": 14,
-        "replies_font_size": 14,
-        "embedded_load_font_size": 14,
+        "reaction_font_size": 16,
+        "progress_font_size": 16,
+        "replies_font_size": 18,
+        "embedded_load_font_size": 16,
         "loading_text_font_size": 30
     },
     "input": {
-        "font_size": 16
+        "font_size": 20
     },
     "animation": {
         "move_speed": 30.0,

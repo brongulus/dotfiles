@@ -1,5 +1,5 @@
 Status:children_remove(3,Status.LEFT)
-Status:children_remove(4,Status.RIGHT)
+-- Status:children_remove(4,Status.RIGHT)
 
 function Entity:click(event, up)
   if up then

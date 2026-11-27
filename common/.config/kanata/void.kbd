@@ -47,7 +47,7 @@ https://github.com/jtroo/kanata/blob/main/docs/setup-linux.md
 
 (deflayer hs
   _     f1   f2   f3   f4   f5   f6   f7   f8   f9   f10  f11  f12
- @prm    _    _    _    _    _    _    _    _    _    _    _    _    _
+ @prm   @oem  _   f3   f4   @off  _   f7   f8   f9    _    _    _    _
   _     mlft @msu mrgt @i3r  _    _    _    _    _    _    _    _    _
   _     @msl @msd @msr @ytf  _  @yfw @yfs @yfn @yfe   _    _    _
   _     @cl  @mwr @mwl @yts  _    _    _   @cl  @cr   _  @mwd   _
